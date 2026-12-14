@@ -1,0 +1,15 @@
+public class FactorialCalculator {
+    public static void main(String[] args) {
+        int n = 5; // Assign any non-negative integer (0 or greater)
+        long factorial = 1; // Use long to hold larger factorials; 0! starts as 1
+
+        if (n < 0) {
+            System.out.println("Factorial is not defined for negative numbers.");
+        } else {
+            for (int i = 1; i <= n; i++) {
+                factorial *= i;
+            }
+            System.out.println(n + "! = " + factorial);
+        }
+    }
+}
